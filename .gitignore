@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+.env
+.venv/
+venv/
+
+*.log
+.DS_Store
+
+# Large simulation/output files
+*.h5
+*.npy
+*.npz
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
